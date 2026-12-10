@@ -24,9 +24,8 @@ Skriptet visar data om användare, operativsystem, hårdvara och nätverk.
 	* Routingtabell och standard gateway
 
 ## Översikt över kommandon
-
 | Kategori | Kommando | Flaggor / Argument | Grep-filter | Utdata |
-| :--- | :--- | :--- | :--- |
+| :--- | :--- | :--- | :--- | :--- |
 | Användare | `echo` | `$USER` | - | Visar aktuell användare |
 | Användare | `cat` | `/etc/passwd` | `grep "sh$"` | Konton med skal |
 | Användare | `sudo` | `-l` | - | Visar vilka kommandon användaren har tillåtelse att köra mot root |
@@ -45,14 +44,14 @@ Skriptet visar data om användare, operativsystem, hårdvara och nätverk.
 ## Utvecklingsmiljö 
 För att skriva, granska och felsöka i skriptet har en arbetsmiljö på Vim satts upp med följande delar:
 
-**Konfiguration i Vim**
+**Konfiguration i Vim:**
 Kontroll att Vim har stöd för syntaxmarkering (`+syntax`), konfiguration av editorn med syntaxmarkering, färgschema, radnummer, automatisk indentering, tabbsteg och bakgrund
 
-**ShellCheck & ALE**
+**ShellCheck & ALE:**
 Installerat ShellCheck samt ALE för att få varningar och felmarkeringar
 
-**Semgrep**
+**Semgrep:**
 Installerat Semgrep med `pipx` för att kunna skanna kod efter risker i mönster och säkerhetsbrister
 
-**Gitleaks**
+**Gitleaks:**
 Installerat Gitleaks för att kunna hitta nycklar och dylikt i arbetskatalogen  
