@@ -24,11 +24,12 @@ Skriptet visar data om användare, operativsystem, hårdvara och nätverk.
 	* Routingtabell och standard gateway
 
 ## Översikt över kommandon
+
 | Kategori | Kommando | Flaggor / Argument | Grep-filter | Utdata |
 | :--- | :--- | :--- | :--- |
 | Användare | `echo` | `$USER` | - | Visar aktuell användare |
-| Användare | `cat` | `etc/passwd` | `grep "sh$"` | Konton med skal |
-| Användare | `sudo` | `-l` | - | Visar vilka kommandon användaren har tillåtelse att köra mot root
+| Användare | `cat` | `/etc/passwd` | `grep "sh$"` | Konton med skal |
+| Användare | `sudo` | `-l` | - | Visar vilka kommandon användaren har tillåtelse att köra mot root |
 | Program / System | `uname` | `-a` | - | Info om OS, kärnan och arkitektur |
 | Program / System | `sudo` | `-V` | - | Installerad version av Sudo |
 | Program / System | `uptime` | - | - | Visar hur länge systemet varit igång |
