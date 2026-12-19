@@ -15,4 +15,12 @@
 | `README.md` | Dokumentationen med lösenordspolicy och instruktioner |
 
 
+## Crack Challenge
 
+Utmaningen genomförd! Samtliga 10 lösenord kunde knäckas med Hashcat.
+
+Resultat: 10/10 (100 %).
+
+Testat av Sandra – 2026-12-19
+
+![Pwned](pwned.png)
