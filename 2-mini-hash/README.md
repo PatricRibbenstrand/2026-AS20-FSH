@@ -1,6 +1,9 @@
 # Övning 2: MD5 HashCracker med Hashcat
 
-#Lösenordpolicy
+## Beskrivning
+I denna övning  genereras 10 slumpmässiga 11-siffriga lösenord och deras MD5-hashar med hjälp av skriptet `safe-hash.py`. Målet är att skapa lösenord som är tillräckligt långa för att inte kunna slås upp i Rainbow Tables och istället kräver en mask-attack med Hashcat (`crack-hash.sh`) för att knäckas. I övningen ingår även ett samarbete via GitHub där en partner ska knäcka hasharna och skicka bildbevis via en Pull Request.
+
+## Lösenordpolicy
 **Längd** 11 siffror (0-9)
 **Mask för Hashcat:** `?d?d?d?d?d?d?d?d?d?d?d`
 **Slumpgenerator:** `secret`
