@@ -9,6 +9,7 @@
 
 |Filnamn | Beskrivning |
 |:--- | :--- |
+| `my_passwords.txt` | Textfil som innehåller de 10 genererade MD5-hasharna |
 | `safe-hash-py` | Python-skript som genererar 10 kryptografiskt säkra 11-siffriga lösenord. Rensad utskrift som endast visar MD5-hasar |
 | `crack-hash.sh` | Bash-skript som visar de knäckta lösenorden.
 | `pwned.png` | Skärmpdump från partner som bekräftar att alla 10 lösenord knäcktes |
