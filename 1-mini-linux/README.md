@@ -15,7 +15,7 @@ Skriptet visar data om användare, operativsystem, hårdvara och nätverk.
 	* Hur länge systemet varit igång
 
 3. **Hårdvara**
-	* Använt och tillgänglit RAM-minne
+	* Använt och tillgängligt RAM-minne
 	* Information om systemets CPU-arkitektur och processor
 	* Anslutna hårddiskar och partitioner
 
@@ -38,6 +38,16 @@ Skriptet visar data om användare, operativsystem, hårdvara och nätverk.
 | Nätverk | `ip addr` | - | - | Nätverksgränssnitt och tilldelade IP-adresser |
 | Nätverk | `ip` | `route` | - | Routingtabell och standard gateway |
 
+## Installation & Användning
+
+### Gör skriptet körbart:
+```bash
+chmod +x script.sh
+```
+### Kör skriptet
+```bash
+./script.sh
+```
 ## Skärmdump på utdata
 ![Skärmdump](dump.png)
 
