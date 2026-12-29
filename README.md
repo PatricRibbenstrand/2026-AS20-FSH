@@ -1,9 +1,14 @@
+# Övningar AS20 - Applied Script
+
 Mitt repo för kursen **Applied Script** här samlar jag alla övningar, skript, dokument och information om dessa.
 ---
-## Översikt av övningar
+## Repository-översikt
 
 ### [1-mini-linux](./1-mini-linux)
-* Bash-skript som samlar data om ett Linux-system utifrån 4 kategorier: Användare, Program/System, Hårdvara och Nätverk. I skriptet visas aktiva användare, konton med skal, sudo-behörigheter, OS/kernel, sudo-version, drifttid, RAM, CPU,  diskar och partitioner, nätverksgränssnitt och routingtabell
+Bash-skript som samlar data om ett Linux-system utifrån 4 kategorier: Användare, Program/System, Hårdvara och Nätverk. I skriptet visas aktiva användare, konton med skal, sudo-behörigheter, OS/kernel, sudo-version, drifttid, RAM, CPU,  diskar och partitioner, nätverksgränssnitt och routingtabell
 
 ### [2-mini-hash](./2-mini-hash)
-* Python- och Bash-skript för att generera och knäcka MD5-lösenord med Hashcat. I övningen har slumpmässiga lösenord skapats och sparats som hashar, testas mot CrackStation (Rainbow Tables) och knäckts med Hashcat. Innehåller även ett samarbete med partner på GitHub där man knäckt varandras lösenord via Fork och Pull Request.
+Python- och Bash-skript för att generera och knäcka MD5-lösenord med Hashcat. I övningen har slumpmässiga lösenord skapats och sparats som hashar, testas mot CrackStation (Rainbow Tables) och knäckts med Hashcat. Innehåller även ett samarbete med partner på GitHub där man knäckt varandras lösenord via Fork och Pull Request.
+
+### [3-mini-edr](./3-mini-edr)
+Python- och PowerShell-skript för att utvärdera och testa att systemets AV/EDR skydd (Windows Defender) reagerar på hot och loggar på ett korrekt sätt. Skriptet skapar en EICAR-testfil, beräknar SHA-256-hash med VirusTotal-länk samt hämtar telemetri (Event ID 1116 och 1117) från säkerhetsloggarna
