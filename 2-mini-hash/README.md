@@ -21,13 +21,17 @@
 ### Generera MD5-hashar
 ```bash
 chmod +x safe-hash.py
+```
+```bash
 ./safe-hash.py > my_passwords.txt
 ```
 ### Knäcka hashar med Hashcat
 ```bash
 chmod +x crack-hash.sh
+```
+```bash
 ./crack-hash.sh my_passwords.txt ?d?d?d?d?d?d?d?d?d?d?d
-
+```
 ## Peer Review
 
 **Reviewer:** [Albin Lager](https://github.com/AlbinLager1)
